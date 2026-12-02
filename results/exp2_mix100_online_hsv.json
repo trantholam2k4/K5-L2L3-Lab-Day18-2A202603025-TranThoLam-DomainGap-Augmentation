@@ -1,0 +1,86 @@
+{
+  "name": "exp2_mix100_online_hsv",
+  "seed": 0,
+  "config": {
+    "note": "Tang so anh synthetic sach len 100 ket hop lat ngang va bien doi mau HSV online de giam lech mau.",
+    "real": 3,
+    "synth": {
+      "count": 100,
+      "exclude": "experiments/synth_exclude.txt"
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "scale": 0.3,
+      "translate": 0.1
+    },
+    "offline": {},
+    "iterations": 600,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 124,
+  "labels": "5aaaa20f8487",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 33,
+        "tp": 20,
+        "fp": 7,
+        "ap50": 66.1,
+        "recall": 60.6,
+        "precision": 74.1
+      },
+      "car": {
+        "support": 111,
+        "tp": 70,
+        "fp": 15,
+        "ap50": 69.7,
+        "recall": 63.1,
+        "precision": 82.4
+      },
+      "all": {
+        "support": 144,
+        "tp": 90,
+        "fp": 22,
+        "ap50": 67.9,
+        "recall": 62.5,
+        "precision": 80.4
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 99.9,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 98.0
+      }
+    }
+  }
+}

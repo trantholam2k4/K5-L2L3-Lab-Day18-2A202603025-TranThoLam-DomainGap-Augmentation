@@ -1,0 +1,10 @@
+﻿{
+  "note": "Bat mosaic va mixup ket hop giam freeze xuong 6 giup mo hinh thich nghi dac trung anh that tot hon.",
+  "real": 4,
+  "synth": {"count": 100, "exclude": "experiments/synth_exclude.txt"},
+  "augment": {"fliplr": 0.5, "hsv_h": 0.015, "hsv_s": 0.5, "hsv_v": 0.4, "scale": 0.4, "mosaic": 0.8, "mixup": 0.15},
+  "offline": {},
+  "iterations": 600,
+  "imgsz": 480,
+  "freeze": 6
+}

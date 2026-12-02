@@ -1,0 +1,10 @@
+﻿{
+  "note": "Tron 30 anh that lap 3 lan voi 60 anh synthetic da loc thoi tiet xau de giam nhieu mien.",
+  "real": 3,
+  "synth": {"count": 60, "exclude": "experiments/synth_exclude.txt"},
+  "augment": {},
+  "offline": {},
+  "iterations": 500,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,79 @@
+{
+  "name": "exp1_mix60_clean",
+  "seed": 0,
+  "config": {
+    "note": "Tron 30 anh that lap 3 lan voi 60 anh synthetic da loc thoi tiet xau de giam nhieu mien.",
+    "real": 3,
+    "synth": {
+      "count": 60,
+      "exclude": "experiments/synth_exclude.txt"
+    },
+    "augment": {},
+    "offline": {},
+    "iterations": 500,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 60,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 110,
+  "labels": "5aaaa20f8487",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 33,
+        "tp": 13,
+        "fp": 4,
+        "ap50": 50.1,
+        "recall": 39.4,
+        "precision": 76.5
+      },
+      "car": {
+        "support": 111,
+        "tp": 66,
+        "fp": 33,
+        "ap50": 63.1,
+        "recall": 59.5,
+        "precision": 66.7
+      },
+      "all": {
+        "support": 144,
+        "tp": 79,
+        "fp": 37,
+        "ap50": 56.6,
+        "recall": 54.9,
+        "precision": 68.1
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.9,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 97.9,
+        "precision": 97.9
+      }
+    }
+  }
+}

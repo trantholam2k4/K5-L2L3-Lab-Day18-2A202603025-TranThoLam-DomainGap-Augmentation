@@ -1,0 +1,10 @@
+﻿{
+  "note": "Ap dung FDA muon phong cach anh that va dan them o to, nguoi co nho vao anh synthetic de tang recall.",
+  "real": 4,
+  "synth": {"count": 100, "exclude": "experiments/synth_exclude.txt"},
+  "augment": {"fliplr": 0.5, "hsv_h": 0.015, "hsv_s": 0.4, "hsv_v": 0.3, "mosaic": 0.5},
+  "offline": {"copies": 1, "apply_to": "synth", "style": "fda", "blur": 0.8, "noise": 10, "paste_car": 3, "paste_person": 2},
+  "iterations": 600,
+  "imgsz": 480,
+  "freeze": 6
+}
